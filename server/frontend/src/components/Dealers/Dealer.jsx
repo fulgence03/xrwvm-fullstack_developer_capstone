@@ -56,6 +56,7 @@ const Dealer = () => {
     return icon;
   }
 
+  /* eslint-disable react-hooks/exhaustive-deps */
   useEffect(() => {
     get_dealer();
     get_reviews();
@@ -64,7 +65,8 @@ const Dealer = () => {
 
       
     }
-  },[]);  
+  },[]);
+  /* eslint-enable react-hooks/exhaustive-deps */
 
 
 return(

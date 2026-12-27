@@ -42,9 +42,11 @@ const Dealers = () => {
       setDealersList(all_dealers)
     }
   }
+  /* eslint-disable react-hooks/exhaustive-deps */
   useEffect(() => {
     get_dealers();
-  },[]);  
+  },[]);
+  /* eslint-enable react-hooks/exhaustive-deps */
 
 
 let isLoggedIn = sessionStorage.getItem("username") != null ? true : false;

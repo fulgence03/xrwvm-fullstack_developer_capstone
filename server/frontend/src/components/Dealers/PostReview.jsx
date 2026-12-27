@@ -84,10 +84,12 @@ const PostReview = () => {
     let carmodelsarr = Array.from(retobj.CarModels)
     setCarmodels(carmodelsarr)
   }
+  /* eslint-disable react-hooks/exhaustive-deps */
   useEffect(() => {
     get_dealer();
     get_cars();
   },[]);
+  /* eslint-enable react-hooks/exhaustive-deps */
 
 
   return (
