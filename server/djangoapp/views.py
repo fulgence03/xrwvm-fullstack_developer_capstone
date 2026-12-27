@@ -94,7 +94,7 @@ def get_dealerships(request, state = "All"):
     if(state == "All"):
         endpoint = "/fetchDealers"
     else:
-        endpoint = "fetchDealers/"+state    
+        endpoint = "/fetchDealers/"+state    
     dealerships = get_request(endpoint)
     return JsonResponse({"status":200, "dealers":dealerships})    
 
@@ -124,7 +124,7 @@ def get_dealer_details(request, dealer_id):
 
 def add_review(request):
     if(request.user.is_anonymous == False):
-        data = json.loads(request_body)
+        data = json.loads(request.body)
         try:
             response = post_review(data)
             return JsonResponse({"status":200})
